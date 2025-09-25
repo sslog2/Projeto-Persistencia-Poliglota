@@ -13,7 +13,7 @@ A aplicação permite gerenciar locais geográficos, calcular distâncias entre 
 
 ## Tecnologias Utilizadas
 
-- **Python 3.x**
+- **Python 3.11**
 - **Streamlit** - Interface web
 - **SQLite** - Banco de dados relacional
 - **MongoDB** - Banco de dados NoSQL
