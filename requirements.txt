@@ -1,0 +1,8 @@
+streamlit
+pymongo
+geopy
+folium
+streamlit-folium
+plotly
+pandas
+pydeck
